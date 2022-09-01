@@ -1,0 +1,1 @@
+https://cdn2.cloudrad.io/RadioMegaCity/stream/listen.m3u
